@@ -38,12 +38,12 @@ To enable keyword auto complete in RIDE, select "Tools->Import Library Spec XML"
   </tr>
   <tr>
       <td>Click On Component</td>
-      <td>buttonId</td>
+      <td>\#buttonId</td>
       <td></td>
   </tr>
   <tr>
       <td>Select From List View By Text</td>
-      <td>listViewId</td>
+      <td>\#listViewId</td>
       <td>Example Text</td>
   </tr>
   <tr>
