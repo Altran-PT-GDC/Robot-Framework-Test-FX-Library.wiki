@@ -15,7 +15,7 @@ To identify it by text, it is only necessary to write the element text:
 
 <h3>Identifying By ID</h3>
 
-To identify it by id, you need to put an hashtag(#) behind the id to identify that the type you want is an id:
+To identify it by id, you need to put an hashtag (#) behind the id to identify that the type you want is an id:
 
 <table>
     <tr>
