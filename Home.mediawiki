@@ -10,6 +10,6 @@ Installation Instructions can be found <a href="https://github.com/Altran-PT-GDC
 
 Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/Keywords-Documentation">here</a>
 
-<b>Test Script Examples/b>
+<b>Test Script Examples</b>
 
 Test script examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/Test-Script-Examples">here</a>
