@@ -9,3 +9,12 @@ Jython is mandatory to run TestFXLibrary in Robot Framework. You can find instal
 <b>Configuring Path</b>
 
 You need to make sure that the Path is configured. Check <a href="http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#configuring-path">here</a>
+
+To be able to execute the library and the application in Robot Framework, you need to add both application and library jars to CLASSPATH.
+You can add them and jybot execution to a script and run it as execution profile in Robot Framework.
+Below is an example of a custom bat script:<br>
+<pre>@echo off</pre>
+<pre>set LIBRARIES_FOLDER=C:\LibraryFolder</pre>
+<pre>set APP_FOLDER=C:\ApplicationFolder</pre>
+<pre>set CLASSPATH=%CLASSPATH%;%LIBRARIES_FOLDER%\*;%APP_FOLDER%\*</pre>
+<pre>jython -m robot.run %*</pre>
