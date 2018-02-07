@@ -24,9 +24,11 @@ Import TestFxLibrary in Robot Framework:
     </tr>
 </table>
 
+
 <b>Example Test Case</b>
 
 <i>***My Test Case***</i>
+
 <table>
   <tr>
       <td>Start Application</td>
