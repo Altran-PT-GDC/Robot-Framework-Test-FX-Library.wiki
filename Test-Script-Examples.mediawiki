@@ -24,6 +24,7 @@ Import TestFxLibrary in Robot Framework:
     </tr>
 </table>
 
+To enable keyword auto complete in RIDE, select "Tools->Import Library Spec XML" and import the library xml file.
 
 <b>Example Test Case</b>
 
