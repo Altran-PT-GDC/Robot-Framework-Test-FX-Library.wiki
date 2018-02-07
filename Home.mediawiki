@@ -13,3 +13,7 @@ Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Rob
 <b>Test Script Examples</b>
 
 Test script examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/Test-Script-Examples">here</a>
+
+<b>Identifying Locators</b>
+
+Examples of how to identify elements in application can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/4.-Identifying-Locators">here</a>
