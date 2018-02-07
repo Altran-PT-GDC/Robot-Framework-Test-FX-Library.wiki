@@ -1,4 +1,6 @@
-In TestFXLibrary, it is possible to identify elements by text or by id. 
+In TestFXLibrary, it is possible to identify elements by text or by id.
+
+A very usefull tool to view elements tree is <a href="http://fxexperience.com/scenic-view/">Scenic View</a>. 
 
 <h3>Identifying By Text</h3>
 
