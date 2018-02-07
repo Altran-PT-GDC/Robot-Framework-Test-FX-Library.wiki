@@ -1,4 +1,4 @@
-<b>Adding JARs To Classpath</b>
+<h3>Adding JARs To Classpath</h3>
 
 In order to execute the library and the application in Robot Framework, you need to add both application and library jars to CLASSPATH.
 You can add them and jybot execution to a script and run it as execution profile in Robot Framework.
@@ -9,7 +9,7 @@ Below is an example of a custom bat script:<br>
 <pre>set CLASSPATH=%CLASSPATH%;%LIBRARIES_FOLDER%\*;%APP_FOLDER%\*</pre>
 <pre>jython -m robot.run %*</pre>
 
-<b>Importing Library</b>
+<h3>Importing Library</h3>
 
 Import TestFxLibrary in Robot Framework:
 
@@ -26,7 +26,7 @@ Import TestFxLibrary in Robot Framework:
 
 To enable keyword auto complete in RIDE, select "Tools->Import Library Spec XML" and import the library xml file.
 
-<b>Example Test Case</b>
+<h3>Example Test Case</h3>
 
 <i>***My Test Case***</i>
 
