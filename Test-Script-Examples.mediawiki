@@ -1,0 +1,51 @@
+<b>Adding JARs To Classpath</b>
+
+In order to execute the library and the application in Robot Framework, you need to add both application and library jars to CLASSPATH.
+You can add them and jybot execution to a script and run it as execution profile in Robot Framework.
+Below is an example of a custom bat script:<br>
+<pre>@echo off</pre>
+<pre>set LIBRARIES_FOLDER=C:\LibraryFolder</pre>
+<pre>set APP_FOLDER=C:\ApplicationFolder</pre>
+<pre>set CLASSPATH=%CLASSPATH%;%LIBRARIES_FOLDER%\*;%APP_FOLDER%\*</pre>
+<pre>jython -m robot.run %*</pre>
+
+<b>Importing Library</b>
+
+Import TestFxLibrary in Robot Framework:
+
+<table>
+    <tr>
+        <td><b>Settings</b></td>
+        <td><b>Value</b></td>
+    </tr>
+    <tr>
+        <td>Library</td>
+        <td>TestFXLibrary</td>
+    </tr>
+</table>
+
+<b>Example Test Case</b>
+
+<i>***My Test Case***</i>
+<table>
+  <tr>
+      <td>Start Application</td>
+      <td>testapp.FxApplication</td>
+      <td></td>
+  </tr>
+  <tr>
+      <td>Click On Component</td>
+      <td>buttonId</td>
+      <td></td>
+  </tr>
+  <tr>
+      <td>Select From List View By Text</td>
+      <td>listViewId</td>
+      <td>Example Text</td>
+  </tr>
+  <tr>
+      <td>Close Application</td>
+      <td></td>
+      <td></td>
+  </tr>
+</table>
