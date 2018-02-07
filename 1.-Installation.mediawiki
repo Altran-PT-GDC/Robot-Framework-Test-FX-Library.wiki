@@ -1,11 +1,11 @@
-<b>Robot Framework</b>
+<h3>Robot Framework</h3>
 
 Installation and usage instructions for Robot Framework can be found <a href="http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html">here</a>.
 
-<b>Jython</b>
+<h3>Jython</h3>
 
 Jython is mandatory to run TestFXLibrary in Robot Framework. You can find installation instructions for Jython <a href="https://wiki.python.org/jython/InstallationInstructions">here</a>.
 
-<b>Configuring Path</b>
+<h3>Configuring Path</h3>
 
 For information on how to configure path for Robot Framework check <a href="http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#configuring-path">here</a>.
