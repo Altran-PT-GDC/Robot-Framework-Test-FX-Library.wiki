@@ -1,0 +1,23 @@
+<h3>Unit Tests</h3>
+
+To run unit tests via Maven by executing the following command in command line : 
+
+<pre>mvn test</pre>
+
+Remember that you need to execute the command on the folder where you have the project.
+
+<h3>Deployment</h3>
+
+If you have added any keyword on the project, you will need to add the test script on the test folder to the correct 
+test suite. 
+
+If you want to compile the project without running the tests you can execute the following the command in command line:
+
+<pre>mvn install -Dmaven.test.skip=true</pre>
+
+<h3>Headless Mode</h3>
+
+If you want to run the tests in a headless environment you can execute the following command in command line:
+
+<pre>mvn clean test -Dtestfx.robot=glass -Dglass.platform=Monocle -Dmonocle.platform=Headless -Dprism.order=j2d</pre>
+
