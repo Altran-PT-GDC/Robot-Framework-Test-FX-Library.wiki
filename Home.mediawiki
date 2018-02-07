@@ -10,14 +10,18 @@ All releases can be found at <a href="https://github.com/Altran-PT-GDC/Robot-Fra
 
 Installation Instructions can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/1.-Installation">here</a>.
 
+<h3>Maven</h3>
+
+Documentation about how to run unit tests and deploy the library with Maven can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/2.-Maven">here</a>.
+
 <h3>Keyword Documentation</h3>
 
-Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/2.-Keywords-Documentation">here</a>.
+Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/3.-Keywords-Documentation">here</a>.
 
 <h3>Executing Test Scripts</h3>
 
-Test script usage and examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/3.-Executing-Test-Scripts">here</a>.
+Test script usage and examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/4.-Executing-Test-Scripts">here</a>.
 
 <h3>Identifying Locators</h3>
 
-Examples of how to identify elements in application can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/4.-Identifying-Locators">here</a>.
+Examples of how to identify elements in application can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/5.-Identifying-Locators">here</a>.
