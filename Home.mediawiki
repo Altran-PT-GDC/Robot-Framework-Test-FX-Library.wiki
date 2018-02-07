@@ -16,7 +16,7 @@ Documentation about how to run unit tests and deploy the library with Maven can 
 
 <h3>Keyword Documentation</h3>
 
-Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/3.-Keywords-Documentation">here</a>.
+Keyword documentation can be found <a href="https://cdn.rawgit.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/585ec941/docs/TestFXLibrary.html">here</a>.
 
 <h3>Executing Test Scripts</h3>
 
