@@ -2,18 +2,22 @@ TestFXLibrary is a Robot Framework test library for JavaFx.
 
 The library allows to create automated test scripts to test Java FX applications using the TestFX framework.
 
+<h3>Download</h3>
+
+All releases can be found at <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/releases">releases</a> page.
+
 <h3>Installation</h3>
 
-Installation Instructions can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/1.-Installation">here</a>
+Installation Instructions can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/1.-Installation">here</a>.
 
 <h3>Keyword Documentation</h3>
 
-Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/2.-Keywords-Documentation">here</a>
+Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/2.-Keywords-Documentation">here</a>.
 
 <h3>Executing Test Scripts</h3>
 
-Test script usage and examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/3.-Executing-Test-Scripts">here</a>
+Test script usage and examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/3.-Executing-Test-Scripts">here</a>.
 
 <h3>Identifying Locators</h3>
 
-Examples of how to identify elements in application can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/4.-Identifying-Locators">here</a>
+Examples of how to identify elements in application can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/4.-Identifying-Locators">here</a>.
