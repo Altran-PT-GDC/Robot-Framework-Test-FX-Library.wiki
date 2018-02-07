@@ -1,0 +1,47 @@
+In TestFXLibrary, it is possible to identify elements by text or by id. 
+
+<h3>Identifying By Text</h3>
+
+To identify it by text, it is only necessary to write the element text:
+
+<table>
+    <tr>
+        <td>Click on component</td>
+        <td>Button Name</td>
+    </tr>
+</table>
+
+<h3>Identifying By ID</h3>
+
+To identify it by id, you need to put an hashtag(#) behind the id to identify that the type you want is an id:
+
+<table>
+    <tr>
+        <td>Click on component</td>
+        <td>\#testLabel</td>
+    </tr>
+</table>
+
+In Robot Framework you need to escape the "#" character, so there is a "\" before it.
+
+<h3>Identifying By Path</h3>
+
+If more than one elements are found when trying to find it by id, it is possible to create a path to the element, separating them with "//". In the example below, the button is inside a vbox:
+
+<table>
+    <tr>
+        <td>Click on component</td>
+        <td>\#vBoxButtonsId//Button 2</td>
+    </tr>
+</table>
+
+<h3>Identifying By Position</h3>
+
+It is also possible to identify an element by it's position, by selecting it's position with "[n]", where "n" is the index of the element, starting at 0, like the example below:
+
+<table>
+    <tr>
+        <td>Click on component</td>
+        <td>\#hBoxTables//Williams[1]</td>
+    </tr>
+</table>
