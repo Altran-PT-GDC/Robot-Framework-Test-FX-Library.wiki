@@ -4,7 +4,7 @@ The library allows to create automated test scripts to test Java FX applications
 
 <b>Installation</b>
 
-Installation Instructions can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/Installation">here</a>
+Installation Instructions can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/1.-Installation">here</a>
 
 <b>Keyword Documentation</b>
 
