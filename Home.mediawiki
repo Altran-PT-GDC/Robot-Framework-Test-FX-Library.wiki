@@ -8,11 +8,11 @@ Installation Instructions can be found <a href="https://github.com/Altran-PT-GDC
 
 <b>Keyword Documentation</b>
 
-Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/Keywords-Documentation">here</a>
+Keyword documentation can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/2.-Keywords-Documentation">here</a>
 
-<b>Test Script Examples</b>
+<b>Executing Test Scripts</b>
 
-Test script examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/Test-Script-Examples">here</a>
+Test script usage and examples can be found <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/wiki/3.-Executing-Test-Scripts">here</a>
 
 <b>Identifying Locators</b>
 
