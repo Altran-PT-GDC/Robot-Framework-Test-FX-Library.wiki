@@ -1,5 +1,3 @@
-<h1>Installation</h1>
-
 <b>Robot Framework</b>
 
 Installation and usage instructions for Robot Framework can be found <a href="http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html">here</a>
