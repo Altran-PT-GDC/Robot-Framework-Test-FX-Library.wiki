@@ -3,11 +3,11 @@
 In order to execute the library and the application in Robot Framework, you need to add both application and library jars to CLASSPATH.
 You can add them and jybot execution to a script and run it as execution profile in Robot Framework.
 Below is an example of a custom bat script:<br>
-<pre>@echo off</pre>
-<pre>set LIBRARIES_FOLDER=C:\LibraryFolder</pre>
-<pre>set APP_FOLDER=C:\ApplicationFolder</pre>
-<pre>set CLASSPATH=%CLASSPATH%;%LIBRARIES_FOLDER%\*;%APP_FOLDER%\*</pre>
-<pre>jython -m robot.run %*</pre>
+<pre>@echo off
+set LIBRARIES_FOLDER=C:\LibraryFolder
+set APP_FOLDER=C:\ApplicationFolder
+set CLASSPATH=%CLASSPATH%;%LIBRARIES_FOLDER%\*;%APP_FOLDER%\*
+jython -m robot.run %*</pre>
 
 <h3>Importing Library</h3>
 
