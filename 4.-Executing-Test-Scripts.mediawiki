@@ -4,9 +4,11 @@ In order to execute the library and the application in Robot Framework, you need
 You can add them and jybot execution to a script and run it as execution profile in Robot Framework.
 Below is an example of a custom bat script:<br>
 <pre>@echo off
+
 set LIBRARIES_FOLDER=C:\LibraryFolder
 set APP_FOLDER=C:\ApplicationFolder
 set CLASSPATH=%CLASSPATH%;%LIBRARIES_FOLDER%\*;%APP_FOLDER%\*
+
 jython -m robot.run %*</pre>
 
 <h3>Importing Library</h3>
