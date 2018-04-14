@@ -1,6 +1,8 @@
-<h3>Adding JARs To Classpath</h3>
+<h3>Running Library Locally</h3>
 
-In order to execute the library and the application in Robot Framework, you need to add both application and library jars to CLASSPATH.
+<h4>Adding JARs To Classpath</h4>
+
+In order to execute the library locally and the application in Robot Framework, you need to add both application and library jars to CLASSPATH.
 You can add them and jybot execution to a script and run it as execution profile in Robot Framework.
 Below is an example of a custom bat script:<br>
 <pre>
@@ -12,20 +14,51 @@ set CLASSPATH=%CLASSPATH%;%LIBRARIES_FOLDER%\*;%APP_FOLDER%\*
 
 jython -m robot.run %*</pre>
 
+<h3>Running Remote Library</h3>
+It is possible to run the library as a remote server by executing the jar file, it creates a server in port 8270.
+In this case, you won't need a custom script nor jython to run your test cases.
+
+To start the server, execute the java file with -cp command to add the library and your application to classpath:
+<pre>java -cp "<library_path>;<app_to_be_tested_path>" <library_class_name></pre>
+
+Example with library and application to test in the same folder:
+<pre>java -cp "testFXLibrary.jar;testFxLibraryDemoApp.jar" TestFXLibrary</pre>
+
+Example with library and application to test in different folders:
+<pre>java -cp "testFXLibrary.jar;C:\TestFxLibrary\testFxLibraryDemoApp.jar" TestFXLibrary</pre>
+
+<h4>Known Issues</h4>
+When running the remote library, the server throws 'No such handler: get_keyword_tags'. This issue is identified in https://github.com/ombre42/jrobotremoteserver/issues/37 but doesn't affect the correct behaviour of the library.
+
 <h3>Importing Library</h3>
 
 Import TestFxLibrary in Robot Framework:
 
 <table>
-    <tr>
-        <td><b>Settings</b></td>
-        <td><b>Value</b></td>
+	<h5>Local Library</h5>
+	<tr>
+		<td><b>Settings</b></td>
+		<td><b>Value</b></td>
     </tr>
     <tr>
         <td>Library</td>
         <td>TestFXLibrary</td>
     </tr>
 </table>
+<table>
+    <h5>Remote Library</h5>
+    <tr>
+        <td><b>Settings</b></td>
+        <td><b>Value</b></td>
+        <td>Arguments</td>
+    </tr>
+    <tr>
+        <td>Library</td>
+        <td>Remote</td>
+        <td>http://localhost:8270/ | WITH NAME | TestFXLibrary</td>
+    </tr>
+</table>
+
 
 To enable keyword auto complete in RIDE, select "Tools->Import Library Spec XML" and import the library xml file.
 
@@ -55,3 +88,5 @@ To enable keyword auto complete in RIDE, select "Tools->Import Library Spec XML"
       <td></td>
   </tr>
 </table>
+
+You can find a demo example JavaFX Application and two test cases (one executing the library as local and another executing it as a remote server) at <a href="https://github.com/Altran-PT-GDC/Robot-Framework-Test-FX-Library/releases">releases</a> page.
