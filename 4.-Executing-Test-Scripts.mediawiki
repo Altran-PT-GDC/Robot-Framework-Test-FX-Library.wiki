@@ -27,6 +27,8 @@ Example with library and application to test in the same folder:
 Example with library and application to test in different folders:
 <pre>java -cp "testFXLibrary.jar;C:\TestFxLibrary\testFxLibraryDemoApp.jar" TestFXLibrary</pre>
 
+ATTENTION: in Unix and Mac the ";" must be replaced by ":" 
+
 <h4>Known Issues</h4>
 When running the remote library, the server throws 'No such handler: get_keyword_tags'. This issue is identified in https://github.com/ombre42/jrobotremoteserver/issues/37 but doesn't affect the correct behaviour of the library.
 
